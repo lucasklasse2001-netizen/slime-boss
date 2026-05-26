@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Slime Boss - Clicker Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🟢 Slime Boss 🟢</h1>
+            <div class="stats">
+                <div class="stat">
+                    <span class="label">Coins:</span>
+                    <span class="value" id="coinCount">0</span>
+                    💰
+                </div>
+                <div class="stat">
+                    <span class="label">Slimes Killed:</span>
+                    <span class="value" id="slimeCount">0</span>
+                    ⚔️
+                </div>
+            </div>
+        </div>
+
+        <div class="game-area">
+            <div class="boss-section">
+                <h2>Boss Slime</h2>
+                <div class="boss-container">
+                    <div class="slime boss" id="boss">
+                        <div class="slime-body"></div>
+                    </div>
+                </div>
+                <div class="boss-info">
+                    <div class="health-bar">
+                        <div class="health-fill" id="bossHealth"></div>
+                    </div>
+                    <p>HP: <span id="bossHP">100</span>/100</p>
+                    <p>Difficulty: <span id="difficulty">Easy</span></p>
+                    <p>Coins per hit: <span id="coinsPerHit">10</span></p>
+                </div>
+            </div>
+
+            <div class="controls">
+                <button id="attackBtn" class="btn btn-attack">⚔️ Attack Slime</button>
+                <button id="eggBtn" class="btn btn-egg">🥚 Open Egg (100 coins)</button>
+                <button id="shopBtn" class="btn btn-shop">🛍️ Shop</button>
+            </div>
+        </div>
+
+        <div class="inventory">
+            <h3>Your Slimes 🟢</h3>
+            <div class="slime-list" id="slimeList">
+                <p class="empty">No slimes yet. Open an egg to get your first slime!</p>
+            </div>
+        </div>
+
+        <div class="modal" id="shopModal">
+            <div class="modal-content">
+                <span class="close" id="closeShop">&times;</span>
+                <h2>Shop</h2>
+                <div class="shop-items">
+                    <div class="shop-item">
+                        <h4>Bronze Egg</h4>
+                        <p>Cost: 100 coins</p>
+                        <button class="btn btn-buy" data-cost="100" data-type="bronze">Buy</button>
+                    </div>
+                    <div class="shop-item">
+                        <h4>Silver Egg</h4>
+                        <p>Cost: 250 coins</p>
+                        <button class="btn btn-buy" data-cost="250" data-type="silver">Buy</button>
+                    </div>
+                    <div class="shop-item">
+                        <h4>Gold Egg</h4>
+                        <p>Cost: 500 coins</p>
+                        <button class="btn btn-buy" data-cost="500" data-type="gold">Buy</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
